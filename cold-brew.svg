@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/></filter></defs>
+<g filter="url(#w)" fill="none" stroke="#4a4238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="110" cy="153" rx="52" ry="8" fill="#e9e1d2"/>
+<path d="M124 50 L140 8 L154 8" stroke="#5f6f45" stroke-width="5"/>
+<path d="M72 34 L82 150 L138 150 L148 34 Z" fill="#fffdf8"/>
+<path d="M75 58 L82 149 L138 149 L145 58 Z" fill="#7a4f35" stroke="none"/>
+<path d="M75 58 L145 58" stroke="#4a4238" stroke-width="2.4"/>
+<rect x="84" y="50" width="22" height="20" rx="4" transform="rotate(-10 95 60)" fill="#f3ece0" stroke-width="2.4"/><rect x="113" y="54" width="21" height="19" rx="4" transform="rotate(14 123 63)" fill="#f3ece0" stroke-width="2.4"/>
+<path d="M72 34 L82 150 L138 150 L148 34 Z"/>
+<ellipse cx="110" cy="110" rx="25" ry="20" fill="#f7f3ec" stroke-width="2.4"/></g><g fill="none" stroke="#4a4238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="101" cy="107" r="2.21" fill="#4a4238" stroke="none"/><circle cx="119" cy="107" r="2.21" fill="#4a4238" stroke="none"/>
+<path d="M106.6 110.4 Q110 114.65 113.4 110.4" stroke-width="2.4"/>
+<ellipse cx="94.2" cy="112.95" rx="4.25" ry="2.55" fill="#eebf98" stroke="none"/><ellipse cx="125.8" cy="112.95" rx="4.25" ry="2.55" fill="#eebf98" stroke="none"/>
+</g></svg>

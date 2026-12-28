@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400;500&family=Sarabun:wght@400&display=swap");
+
+/* 1 ทั้งหน้า */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f7f3ec;
+  color: #4a4238;
+  font-family: "Sarabun", "Noto Sans Thai", sans-serif;
+  line-height: 1.9;
+}
+
+h2 {
+  color: #5f6f45;
+  font-family: "Noto Serif Thai", serif;
+  font-weight: 500;
+}
+
+/* 2 ส่วนหัว */
+.site-header {
+  padding: 2rem;
+  border-bottom: 1px solid #e3dacb;
+  text-align: center;
+}
+
+.logo {
+  margin: 0;
+  font-family: "Noto Serif Thai", serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+}
+
+.main-nav a {
+  padding: 0.5rem 1rem;
+  color: #6f6557;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.main-nav a:hover {
+  color: #5f6f45;
+}
+
+/* 3 ทักทายลูกค้า */
+.hero-section {
+  padding: 7rem 2rem;
+  background: radial-gradient(circle, #f7f3ec 13rem, #e9e1d2 13.1rem);
+  color: #7a4f35;
+  text-align: center;
+}
+
+.hero-img {
+  width: 14rem;
+}
+
+.hero-section h2 {
+  margin: 1rem 0 0;
+  color: #7a4f35;
+  font-size: 1.7rem;
+}
+
+/* 4 เมนู */
+.menu {
+  padding: 4rem 2rem;
+}
+
+#sweets {
+  background-color: #f1ebdf;
+}
+
+.section-title {
+  margin: 0 0 2rem;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1.5rem;
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+/* 5 การ์ดเมนู */
+.card {
+  padding: 1.5rem;
+  border: 1px solid #e3dacb;
+  border-radius: 4px;
+  background-color: #fffdf8;
+  text-align: center;
+}
+
+.card.featured {
+  border-color: #c5cdb0;
+  background-color: #eef0e4;
+}
+
+.card-img {
+  width: 9rem;
+}
+
+.card-title {
+  margin: 0.5rem 0 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.card-desc {
+  margin: 0;
+  color: #6f6557;
+  font-size: 0.9rem;
+}
+
+.price {
+  color: #7a4f35;
+  font-size: 1.1rem;
+}
+
+.badge {
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid;
+  border-radius: 4px;
+  color: #5f6f45;
+  font-size: 0.8rem;
+}
+
+/* 6 ส่วนท้าย */
+.site-footer {
+  padding: 2rem;
+  border-top: 1px solid #e3dacb;
+  color: #6f6557;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}

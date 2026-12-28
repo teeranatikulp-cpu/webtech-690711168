@@ -3,42 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>หน้าแรกของฉัน</title>
+  <title>Leaf &amp; Bean Café</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a href="mailto:info@example.com?subject=สอบถาม">อีเมล</a>
-<a href="tel:+66812345678">โทร 081-234-5678</a>
-<a href="files/menu.pdf" download>ดาวน์โหลดเมนู</a>
-<a href="index.html"><img src="logo.png" alt="หน้าแรก" width="100"></a>
-<h2 id="menu">เมนู</h2>
-<nav>
-  <a href="index.html">หน้าแรก</a> |
-  <a href="about.html">เกี่ยวกับเรา</a>
-</nav>
+  <!-- ส่วนหัว -->
+  <header class="site-header" id="top">
+    <h1 class="logo">Leaf &amp; Bean Café</h1>
+    <nav class="main-nav">
+      <a href="#drinks">เครื่องดื่ม</a>
+      <a href="#sweets">ขนม</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+  </header>
 
-  <!-- Absolute: เว็บอื่น -->
-<a href="https://www.w3schools.com">W3Schools</a>
-<!-- Relative: ไฟล์ในเว็บเรา -->
-<a href="about.html">เกี่ยวกับเรา</a>
-<a href="pages/contact.html">ติดต่อเรา</a>
-<a href="../index.html">กลับหน้าหลัก</a>
-<!-- Anchor: ตำแหน่งในหน้าเดียวกัน -->
-<a href="#menu">ดูเมนู</a>
+  <main>
+    <!-- ทักทายลูกค้า -->
+    <section class="hero-section">
+      <img class="hero-img" src="img/cafe-cat.svg" alt="แมวนอนหลับข้างถ้วยชา">
+      <h2>กาแฟดี ๆ เริ่มต้นที่นี่</h2>
+      <p>เมล็ดกาแฟจากดอยสูง ชงสดทุกแก้ว</p>
+    </section>
 
+    <!-- เมนูเครื่องดื่ม -->
+    <section class="menu" id="drinks">
+      <h2 class="section-title">เครื่องดื่ม</h2>
+      <div class="menu-grid">
+        <div class="card">
+          <img class="card-img" src="img/espresso.svg" alt="กาแฟ Espresso ร้อน">
+          <h3 class="card-title">Espresso</h3>
+          <p class="card-desc">เข้มข้น หอมกรุ่น</p>
+          <span class="price">฿55</span>
+        </div>
+        <div class="card featured">
+          <img class="card-img" src="img/matcha.svg" alt="Matcha Latte ร้อน">
+          <h3 class="card-title">Matcha Latte</h3>
+          <p class="card-desc">ชาเขียวจากอุจิ นมนุ่ม</p>
+          <span class="price">฿75</span>
+          <span class="badge">แนะนำ</span>
+        </div>
+        <div class="card">
+          <img class="card-img" src="img/cold-brew.svg" alt="กาแฟ Cold Brew ใส่น้ำแข็ง">
+          <h3 class="card-title">Cold Brew</h3>
+          <p class="card-desc">สกัดเย็น 12 ชั่วโมง</p>
+          <span class="price">฿65</span>
+        </div>
+      </div>
+    </section>
 
-  <h1>สวัสดี เว็บเทคโนโลยี</h1>
-  <h2>หัวข้อรอง</body>
-    <h3>หัวข้อย่อย</html>
-  <p>ฉันชื่อ สิปปกร อุษาสิริ รหัสนักศึกษา 690710990</p>
-  <hr>
-<p>Hello     World</p>
-<pre>
-  *
- ***
-*****
-</pre>
-<p>ราคา <del>฿75</del> <ins>฿65</ins></p>
-<p>สูตรน้ำ H<sub>2</sub>O พื้นที่วงกลม πr<sup>2</sup></p>
-<p><strong><em>สำคัญมาก</em></strong></p>
+    <!-- เมนูขนม -->
+    <section class="menu" id="sweets">
+      <h2 class="section-title">ขนม</h2>
+      <div class="menu-grid">
+        <div class="card">
+          <img class="card-img" src="img/dorayaki.svg" alt="ขนมโดรายากิไส้ถั่วแดง">
+          <h3 class="card-title">Dorayaki</h3>
+          <p class="card-desc">แป้งนุ่ม ไส้ถั่วแดง</p>
+          <span class="price">฿45</span>
+        </div>
+        <div class="card">
+          <img class="card-img" src="img/daifuku.svg" alt="ขนมไดฟูกุ 2 ลูก">
+          <h3 class="card-title">Daifuku</h3>
+          <p class="card-desc">โมจินุ่มหนึบ 2 ลูก</p>
+          <span class="price">฿40</span>
+        </div>
+        <div class="card">
+          <img class="card-img" src="img/castella.svg" alt="เค้กคาสเตลลา 1 ชิ้น">
+          <h3 class="card-title">Castella</h3>
+          <p class="card-desc">เค้กไข่น้ำผึ้ง เนื้อฉ่ำ</p>
+          <span class="price">฿50</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ส่วนท้าย -->
+  <footer class="site-footer" id="contact">
+    <p>เปิดทุกวัน 8.00 ถึง 18.00 น.</p>
+    <p>&copy; 2026 Leaf &amp; Bean Café</p>
+  </footer>
 </body>
 </html>
